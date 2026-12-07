@@ -39,14 +39,17 @@ AI Engineer and Full Stack Developer with about 6 years of experience, focused o
 
 **Education**
 
-*Undergraduate and graduate*
+*Undergraduate*
 - Bachelor's in Software Engineering (in progress)
+- Associate degree in Systems Analysis and Development
+
+*Postgraduate*
 - Postgraduate in Data Engineering & AI (in progress)
 - Postgraduate in BI, Big Data & AI (in progress)
 - Postgraduate in Software Engineering
-- Associate degree in Systems Analysis and Development
 
 *Technical (high school level)*
+- Electrical Technician (in progress)
 - Electronics Technician
 - Surveying Technician
 
@@ -71,14 +74,17 @@ Engenheiro de IA e Desenvolvedor Full Stack com cerca de 6 anos de experiência,
 
 **Formação**
 
-*Graduação e pós-graduação*
+*Graduação*
 - Bacharelado em Engenharia de Software (em andamento)
+- Tecnólogo em Análise e Desenvolvimento de Sistemas
+
+*Pós-graduação*
 - Pós-graduação em Engenharia de Dados e IA (em andamento)
 - Pós-graduação em BI, Big Data e IA (em andamento)
 - Pós-graduação em Engenharia de Software
-- Tecnólogo em Análise e Desenvolvimento de Sistemas
 
 *Técnico de nível médio*
+- Técnico em Eletrotécnica (em andamento)
 - Técnico em Eletrônica
 - Técnico em Agrimensura
 
