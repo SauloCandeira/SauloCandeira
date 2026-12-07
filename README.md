@@ -53,8 +53,8 @@ Engenheiro de IA e Desenvolvedor Full Stack com cerca de 6 anos de experiência,
 - **Cloud:** AWS (SQS, Lambda)
 - **IoT e hardware:** ESP32, Raspberry Pi, LoRa/LoRaWAN, GNSS/RTK
 
-**Projetos**
-- **PlanetGeo:** georreferenciamento e monitoramento de imóveis rurais e urbanos com drone, satélite e IA. Em uso pela KL Ambiental.
+**Principais projetos**
+- **PlanetGeo:** georreferenciamento e monitoramento de imóveis rurais e urbanos com drone, satélite e IA. 
 - **Orkestrai:** plataforma para desenvolver projetos de ciência de dados em várias áreas.
 - **Rola Depois:** app Flutter que bloqueia redes sociais até você responder um quiz de concurso.
 
