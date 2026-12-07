@@ -24,8 +24,10 @@
 
 AI Engineer and Full Stack Developer with about 6 years of experience, focused on software, data and AI applied to precision systems and IoT. Based in Brasília, Brazil, working 100% remote.
 
+🐍 **Python is my main language and has been my main focus lately**, especially for AI, data engineering, RAG and agents.
+
 **What I work with**
-- **AI & Data:** Python, machine learning, data engineering, BI
+- **AI & Data:** Python (main language), machine learning, data engineering, BI
 - **Back-end:** PHP/Laravel, C#/.NET, Node.js, REST APIs, microservices
 - **Front-end & mobile:** React, Angular, React Native, Ionic, Flutter
 - **Databases:** PostgreSQL, SQL Server
@@ -59,8 +61,10 @@ AI Engineer and Full Stack Developer with about 6 years of experience, focused o
 
 Engenheiro de IA e Desenvolvedor Full Stack com cerca de 6 anos de experiência, focado em software, dados e IA aplicados a sistemas de precisão e IoT. Brasília-DF, trabalhando 100% remoto.
 
+🐍 **Python é minha linguagem principal e meu foco nos últimos tempos**, principalmente em IA, engenharia de dados, RAG e agentes.
+
 **Com o que eu trabalho**
-- **IA e dados:** Python, machine learning, engenharia de dados, BI
+- **IA e dados:** Python (linguagem principal), machine learning, engenharia de dados, BI
 - **Back-end:** PHP/Laravel, C#/.NET, Node.js, APIs REST, microsserviços
 - **Front-end e mobile:** React, Angular, React Native, Ionic, Flutter
 - **Bancos de dados:** PostgreSQL, SQL Server
