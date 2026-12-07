@@ -26,6 +26,7 @@ AI Engineer and Full Stack Developer with about 6 years of experience, focused o
 
 **What I work with**
 - **AI & Data:** Python (main language), machine learning, data engineering, BI
+- **LLMs & agents:** LLM, RAG, LangGraph, Neo4j, MCP
 - **Back-end:** PHP/Laravel, C#/.NET, Node.js, REST APIs, microservices
 - **Front-end & mobile:** React, Angular, React Native, Ionic, Flutter
 - **Databases:** PostgreSQL, SQL Server
@@ -61,6 +62,7 @@ Engenheiro de IA e Desenvolvedor Full Stack com cerca de 6 anos de experiência,
 
 **Com o que eu trabalho**
 - **IA e dados:** Python (linguagem principal), machine learning, engenharia de dados, BI
+- **LLMs e agentes:** LLM, RAG, LangGraph, Neo4j, MCP
 - **Back-end:** PHP/Laravel, C#/.NET, Node.js, APIs REST, microsserviços
 - **Front-end e mobile:** React, Angular, React Native, Ionic, Flutter
 - **Bancos de dados:** PostgreSQL, SQL Server
