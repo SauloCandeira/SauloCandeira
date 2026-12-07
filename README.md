@@ -32,10 +32,10 @@ AI Engineer and Full Stack Developer with about 6 years of experience, focused o
 - **Cloud:** AWS (SQS, Lambda)
 - **IoT & hardware:** ESP32, Raspberry Pi, LoRa/LoRaWAN, GNSS/RTK
 
-**Projects**
-- **PlanetGeo:** georeferencing and monitoring of rural and urban properties using drones, satellite imagery and AI. In production at KL Ambiental.
-- **Orkestrai:** platform for building data science projects across different fields.
-- **Rola Depois:** Flutter app that blocks social media until you answer a study quiz.
+**Main projects**
+- **PlanetGeo:** georeferencing and monitoring of rural and urban properties using drones, satellite imagery and AI. MCP server connected to LLMs for map generation with QGIS, Pydantic and GDAL.
+- **Orkestrai:** platform for building data science projects across different fields, including hybrid RAG, agentic RAG and GraphRAG.
+- **Rola Depois:** Flutter app that blocks social media until you answer a civil service exam quiz, backed by big data, RAG and BI to maximize study productivity.
 
 **Education:** Postgraduate in Data Engineering & AI and in BI, Big Data & AI (Focus), Postgraduate in Software Engineering, Systems Analysis and Development degree, Electronics and Surveying technician.
 
@@ -54,9 +54,9 @@ Engenheiro de IA e Desenvolvedor Full Stack com cerca de 6 anos de experiência,
 - **IoT e hardware:** ESP32, Raspberry Pi, LoRa/LoRaWAN, GNSS/RTK
 
 **Principais projetos**
-- **PlanetGeo:** georreferenciamento e monitoramento de imóveis rurais e urbanos com drone, satélite e IA. 
-- **Orkestrai:** plataforma para desenvolver projetos de ciência de dados em várias áreas.
-- **Rola Depois:** app Flutter que bloqueia redes sociais até você responder um quiz de concurso.
+- **PlanetGeo:** georreferenciamento e monitoramento de imóveis rurais e urbanos com drone, satélite e IA. Servidor MCP conectado a LLMs para geração de mapas com QGIS, Pydantic e GDAL.
+- **Orkestrai:** plataforma para desenvolver projetos de ciência de dados em várias áreas, com projetos de RAG híbrido, RAG agêntico e GraphRAG.
+- **Rola Depois:** app Flutter que bloqueia redes sociais até você responder um quiz de concurso, com big data, RAG e BI para maximizar a produtividade nos estudos.
 
 **Formação:** Pós em Engenharia de Dados e IA e em BI, Big Data e IA (Focus), Pós em Engenharia de Software, Tecnólogo em Análise e Desenvolvimento de Sistemas, Técnico em Eletrônica e em Agrimensura.
 
