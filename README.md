@@ -37,7 +37,18 @@ AI Engineer and Full Stack Developer with about 6 years of experience, focused o
 - **Orkestrai:** platform for building data science projects across different fields, including hybrid RAG, agentic RAG and GraphRAG.
 - **Rola Depois:** Flutter app that blocks social media until you answer a civil service exam quiz, backed by big data, RAG and BI to maximize study productivity.
 
-**Education:** Postgraduate in Data Engineering & AI and in BI, Big Data & AI (Focus), Postgraduate in Software Engineering, Systems Analysis and Development degree, Electronics and Surveying technician.
+**Education**
+
+*Undergraduate and graduate*
+- Bachelor's in Software Engineering (in progress)
+- Postgraduate in Data Engineering & AI (in progress)
+- Postgraduate in BI, Big Data & AI (in progress)
+- Postgraduate in Software Engineering
+- Associate degree in Systems Analysis and Development
+
+*Technical (high school level)*
+- Electronics Technician
+- Surveying Technician
 
 ---
 
@@ -58,7 +69,18 @@ Engenheiro de IA e Desenvolvedor Full Stack com cerca de 6 anos de experiência,
 - **Orkestrai:** plataforma para desenvolver projetos de ciência de dados em várias áreas, com projetos de RAG híbrido, RAG agêntico e GraphRAG.
 - **Rola Depois:** app Flutter que bloqueia redes sociais até você responder um quiz de concurso, com big data, RAG e BI para maximizar a produtividade nos estudos.
 
-**Formação:** Pós em Engenharia de Dados e IA e em BI, Big Data e IA (Focus), Pós em Engenharia de Software, Tecnólogo em Análise e Desenvolvimento de Sistemas, Técnico em Eletrônica e em Agrimensura.
+**Formação**
+
+*Graduação e pós-graduação*
+- Bacharelado em Engenharia de Software (em andamento)
+- Pós-graduação em Engenharia de Dados e IA (em andamento)
+- Pós-graduação em BI, Big Data e IA (em andamento)
+- Pós-graduação em Engenharia de Software
+- Tecnólogo em Análise e Desenvolvimento de Sistemas
+
+*Técnico de nível médio*
+- Técnico em Eletrônica
+- Técnico em Agrimensura
 
 ---
 
